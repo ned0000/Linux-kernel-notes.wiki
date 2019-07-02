@@ -1,0 +1,1 @@
+Analysis to function start_kernel().
