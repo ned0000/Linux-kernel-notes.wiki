@@ -1,3 +1,6 @@
+# Processor family
+The processor type is x86-64. It's 64-bit kernel.
+
 # Generate tags file for editor
 1. Enter kernel directory.
 
