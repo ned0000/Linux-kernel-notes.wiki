@@ -1,9 +1,7 @@
 # Kernel start routine
 I start reading the kernel from routine 'start_kernel' at 'init/main.c'. The routine will initialize kernel and finally start the first process.
 
-# Debug kernel
-The section describes how to debug kernel with QEMU and gdb.
-## Starting VNC server
+# Starting VNC server
 Use following command to start VNC server. The option "localhost no" tells vncserver to allow remote connection.
 ```
 vncserver -localhost no
