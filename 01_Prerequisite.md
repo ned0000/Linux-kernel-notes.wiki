@@ -10,11 +10,17 @@ The following command is used to install xfce4 on the Ubuntu system:
 sudo apt-get install xfce4 xfce4-goodies
 ```
 
-# Install vnc server
-The reason why I install vnc server is that I'm working with laptop connecting to the server with Ubuntu system, the server doesn't have display and even the mouse and keyboard.
+# Install VNC server
+The reason why I install VNC server is that I'm working with laptop connecting to the server with Ubuntu system, the server doesn't have display and even the mouse and keyboard.
 The following command is used to install vnc server on the Ubuntu system:
 ```
 sudo apt-get install vnc4server
+```
+
+# Setup VNC server password
+Use following command to setup VNC server password. The password is required when using VNC viewer.
+```
+vncpasswd
 ```
 
 # Install machine emulator QEMU
@@ -23,8 +29,8 @@ The following command is used to install QEMU on the Ubuntu system:
 sudo apt-get install qemu-system
 ```
 
-# Install vnc viewer
-Vnc viewer is installed to my laptop, so I can get GUI for xwindow and the guest OS.
+# Install VNC viewer
+VNC viewer is installed to my laptop, so I can get GUI for xwindow and the guest OS.
 
 # Install compile tools
 Gcc, gdb and other compile tools are required to build and debug kernel. Some tools may be also necessary and if I forget to mention them, we can easily install them with apt command.
